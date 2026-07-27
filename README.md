@@ -153,15 +153,17 @@ project-root/
 
 ## Citation
 
-This code is not yet associated with a published paper. If you find it useful for research or teaching, please cite the GitHub repository directly:
-
 ```
-@misc{CodeEnhancer2025,
-  author = {{Cybersecurity Research Lab}},
-  title = {{CodeEnhancer}: {LLM}-Generated Python Code Enhancement Through SAST Integration and Fine-Tuning},
-  year = {2025},
-  howpublished = {\url{https://github.com/cyb3rlab/CodeEnhancer}}
-}
+@article{LEE2026115925,
+title = {CodeEnhancer: LLM-generated Python code enhancement through SAST integration and fine-tuning},
+journal = {Knowledge-Based Systems},
+volume = {342},
+pages = {115925},
+year = {2026},
+issn = {0950-7051},
+doi = {https://doi.org/10.1016/j.knosys.2026.115925},
+url = {https://www.sciencedirect.com/science/article/pii/S0950705126006519},
+author = {Jongmin Lee and Khang Mai and Nakul Ghate and Tomohiko Yagyu and Razvan Beuran and Yasuo Tan},
 ```
 
 
